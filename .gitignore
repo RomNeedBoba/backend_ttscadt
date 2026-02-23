@@ -1,0 +1,30 @@
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+generated_audio/
+*.wav
+
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Big datasets
+for_fenimisdataset/All_dataset/
+for_fenimisdataset/Khmer_dataset/
+for_fenimisdataset/DUMMY2/
+for_fenimisdataset/preprocess/
+
+# Gradio secrets
+for_fenimisdataset/.gradio/
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
